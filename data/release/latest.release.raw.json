@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 3203783,
       "digest": "sha256:0369bd6b61d1e452a3b66f051efbf678e6ee1e9d3970bb3f9c207bde016c1fda",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-11-04T05:43:15Z",
       "updated_at": "2026-11-04T05:43:15Z",
       "browser_download_url": "https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-aarch64-apple-darwin.mcpb"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 106,
       "digest": "sha256:f8d7df2eb7e7ff55d0302fbe1531d840f5b8a4d1a1d3b616d6977f693944fc00",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-04T05:43:15Z",
       "updated_at": "2026-11-04T05:43:15Z",
       "browser_download_url": "https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-aarch64-apple-darwin.mcpb.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3175798,
       "digest": "sha256:672da9425d6a4fcc8455f627e3295650cb2194f2913f86cb20a00ead59ad2549",
-      "download_count": 272,
+      "download_count": 282,
       "created_at": "2026-11-04T05:43:15Z",
       "updated_at": "2026-11-04T05:43:15Z",
       "browser_download_url": "https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-aarch64-apple-darwin.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 108,
       "digest": "sha256:4845e4d1c1ee9ecfd28d2d8acb5381b5c15bdee31b1f5ff676aa246dbe1b79c1",
-      "download_count": 28,
+      "download_count": 31,
       "created_at": "2026-11-04T05:43:15Z",
       "updated_at": "2026-11-04T05:43:15Z",
       "browser_download_url": "https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-aarch64-apple-darwin.tar.gz.sha256"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3435930,
       "digest": "sha256:a99c12aa2f29132b68c71edbac2f34f178b67db1a70c67fd9b07db007aadb29c",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-04T05:43:15Z",
       "updated_at": "2026-11-04T05:43:15Z",
       "browser_download_url": "https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-aarch64-unknown-linux-gnu.mcpb"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 111,
       "digest": "sha256:49fa8506ee3842d3b89ce67b7d78e5f203b1f059b78ca822b2f3857ca5cfa64b",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-04T05:43:15Z",
       "updated_at": "2026-11-04T05:43:15Z",
       "browser_download_url": "https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-aarch64-unknown-linux-gnu.mcpb.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 3426074,
       "digest": "sha256:a9a8ad14a02095c6aa759d8b1da549b854ae01ed62a35e5e3761e100ddeecaf9",
-      "download_count": 18,
+      "download_count": 19,
       "created_at": "2026-11-04T05:43:15Z",
       "updated_at": "2026-11-04T05:43:15Z",
       "browser_download_url": "https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-aarch64-unknown-linux-gnu.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 113,
       "digest": "sha256:12dc8a02053e5bdd7acee80c6e280024ad45f9e242458e7daaaf5b30fca87ad6",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-11-04T05:43:15Z",
       "updated_at": "2026-11-04T05:43:15Z",
       "browser_download_url": "https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-aarch64-unknown-linux-gnu.tar.gz.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 5798012,
       "digest": "sha256:b91bd47c5411e5c5539348e764aad3bca8877dfd93558899216c27544b17e06d",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-04T05:43:15Z",
       "updated_at": "2026-11-04T05:43:15Z",
       "browser_download_url": "https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-aarch64-unknown-linux-musl.mcpb"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 112,
       "digest": "sha256:80dfc1cddcfe7c319574b010dbbb5c6a36e558e372b105a344de1f554731c503",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-04T05:43:15Z",
       "updated_at": "2026-11-04T05:43:15Z",
       "browser_download_url": "https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-aarch64-unknown-linux-musl.mcpb.sha256"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 5772983,
       "digest": "sha256:3d2ec1e669ff28055c112d7d9a0fa58684503886dcfed756042fd8bdb8bac538",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-11-04T05:43:15Z",
       "updated_at": "2026-11-04T05:43:15Z",
       "browser_download_url": "https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-aarch64-unknown-linux-musl.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 114,
       "digest": "sha256:6d86a92d2c6e80a8aa1a228959d387a6b17a203b3d028bceb32dc693589dd55a",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-04T05:43:15Z",
       "updated_at": "2026-11-04T05:43:15Z",
       "browser_download_url": "https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-aarch64-unknown-linux-musl.tar.gz.sha256"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 3376005,
       "digest": "sha256:f6397182c7554e68ce4b55321f09d4d9cba1fb12cf5112bbc1c46a64285a484d",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-04T05:43:15Z",
       "updated_at": "2026-11-04T05:43:15Z",
       "browser_download_url": "https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-x86_64-apple-darwin.mcpb"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 105,
       "digest": "sha256:e5061315a964efe528c905eb8ca952417ba6da6ae410a42d2adf71e0a25fc753",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-04T05:43:15Z",
       "updated_at": "2026-11-04T05:43:15Z",
       "browser_download_url": "https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-x86_64-apple-darwin.mcpb.sha256"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 3305477,
       "digest": "sha256:55ed123ad9845ca501f9d0e55a0484c313368396298ab98e1b78a98c5b143c54",
-      "download_count": 26,
+      "download_count": 27,
       "created_at": "2026-11-04T05:43:15Z",
       "updated_at": "2026-11-04T05:43:15Z",
       "browser_download_url": "https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-x86_64-apple-darwin.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 107,
       "digest": "sha256:8d9c5568e852960498aea10d86d9dfa7e75cf0e27314e99c7bd185ee66c57b88",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-11-04T05:43:15Z",
       "updated_at": "2026-11-04T05:43:15Z",
       "browser_download_url": "https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-x86_64-apple-darwin.tar.gz.sha256"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 3586477,
       "digest": "sha256:519e3ab7df1f1ca2ef1bd8afddaf3e2fc63142296c80bc51d4cf047a7d691b75",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-11-04T05:43:15Z",
       "updated_at": "2026-11-04T05:43:15Z",
       "browser_download_url": "https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-x86_64-unknown-linux-gnu.mcpb"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 110,
       "digest": "sha256:3c734ff65506d7da2092d6202129e23fc3962a9d887adeaed8540a919ef28dfe",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-04T05:43:15Z",
       "updated_at": "2026-11-04T05:43:15Z",
       "browser_download_url": "https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-x86_64-unknown-linux-gnu.mcpb.sha256"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 3519184,
       "digest": "sha256:de9ecd49d36cf14d780651ee6684c1a9ae8e6d08fa5848caeee984fa1e4f77d4",
-      "download_count": 289,
+      "download_count": 298,
       "created_at": "2026-11-04T05:43:15Z",
       "updated_at": "2026-11-04T05:43:15Z",
       "browser_download_url": "https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-x86_64-unknown-linux-gnu.tar.gz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 112,
       "digest": "sha256:75189dbff0ac71b2b808e861034cbbfd77650db947094215164c041840b1e602",
-      "download_count": 115,
+      "download_count": 123,
       "created_at": "2026-11-04T05:43:15Z",
       "updated_at": "2026-11-04T05:43:15Z",
       "browser_download_url": "https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-x86_64-unknown-linux-gnu.tar.gz.sha256"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 5747254,
       "digest": "sha256:af8ba64cf8d35ffc76e3a9a4778f9939c88ee2ff19bc4da1651225ca2540d334",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-11-04T05:43:15Z",
       "updated_at": "2026-11-04T05:43:15Z",
       "browser_download_url": "https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-x86_64-unknown-linux-musl.mcpb"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 111,
       "digest": "sha256:e45f27652e70d0264d8a3ce1880909b66a5e717772636b9d6951add2144b4edb",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-04T05:43:15Z",
       "updated_at": "2026-11-04T05:43:15Z",
       "browser_download_url": "https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-x86_64-unknown-linux-musl.mcpb.sha256"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 5650122,
       "digest": "sha256:871ad6c0b96287607bf641e780663cae5629a4e9947a215488ac03f29a199439",
-      "download_count": 54,
+      "download_count": 56,
       "created_at": "2026-11-04T05:43:15Z",
       "updated_at": "2026-11-04T05:43:15Z",
       "browser_download_url": "https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-x86_64-unknown-linux-musl.tar.gz"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 113,
       "digest": "sha256:11b5a830d12dc29defdcff7587dd9fecea9a2ef436c63b120574b89f36ff1b2e",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-11-04T05:43:15Z",
       "updated_at": "2026-11-04T05:43:15Z",
       "browser_download_url": "https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-x86_64-unknown-linux-musl.tar.gz.sha256"
