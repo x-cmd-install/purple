@@ -38,22 +38,22 @@ Total: **194,312** lines of code across **370** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 808 · **Forks**: 45 · **Open issues**: 95 · **Contributors**: 5
+- **Stars**: 809 · **Forks**: 45 · **Open issues**: 96 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 228 · **Merged PRs**: 71 · **Open PRs**: 6 · **Closed issues**: 88 · **Open issues**: 7 · **Commits**: 563
+- **Releases**: 228 · **Merged PRs**: 71 · **Open PRs**: 6 · **Closed issues**: 88 · **Open issues**: 8 · **Commits**: 563
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 3 | 3 | 6 | 4 | 1 | 9 |
-| last60d | 2026-10-04 | 8 | 12 | 6 | 13 | 3 | 43 |
-| 90d | 2026-09-04 | 13 | 18 | 6 | 20 | 3 | 65 |
-| last180d | 2026-06-06 | 21 | 47 | 6 | 35 | 4 | 132 |
-| 360d | 2025-12-08 | 100 | 71 | 6 | 88 | 7 | 553 |
-| last720d | 2024-12-13 | 100 | 71 | 6 | 88 | 7 | 563 |
+| 30d | 2026-11-04 | 1 | 3 | 6 | 4 | 2 | 9 |
+| last60d | 2026-10-05 | 8 | 12 | 6 | 13 | 4 | 43 |
+| 90d | 2026-09-05 | 13 | 18 | 6 | 20 | 4 | 65 |
+| last180d | 2026-06-07 | 20 | 47 | 6 | 35 | 5 | 132 |
+| 360d | 2025-12-09 | 100 | 71 | 6 | 88 | 8 | 553 |
+| last720d | 2024-12-14 | 100 | 71 | 6 | 88 | 8 | 563 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for purple lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:32:43Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:47:00Z._
