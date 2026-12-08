@@ -14,11 +14,11 @@ x install purple
 
 ## Code insight
 
-Total: **194,312** lines of code across **370** files in the top 5 languages.
+Total: **195,000** lines of code across **370** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 190,040 | 13,923 | 18,087 | 280 |
+| Rust | 190,728 | 13,946 | 18,145 | 280 |
 | Sh | 1,947 | 750 | 301 | 14 |
 | Json | 1,215 | 0 | 0 | 62 |
 | Html | 340 | 2 | 9 | 1 |
@@ -32,57 +32,57 @@ Total: **194,312** lines of code across **370** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v3.34.2` (2026-11-04)
-- **Last commit**: 2026-12-04
+- **Latest**: `v3.34.3` (2026-12-08)
+- **Last commit**: 2026-12-08
 - **Assets in release**: 24
 
 ## Popularity
 
-- **Stars**: 812 · **Forks**: 45 · **Open issues**: 98 · **Contributors**: 5
+- **Stars**: 813 · **Forks**: 45 · **Open issues**: 98 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 228 · **Merged PRs**: 71 · **Open PRs**: 6 · **Closed issues**: 89 · **Open issues**: 9 · **Commits**: 564
+- **Releases**: 229 · **Merged PRs**: 75 · **Open PRs**: 2 · **Closed issues**: 90 · **Open issues**: 8 · **Commits**: 573
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 3 | 6 | 5 | 3 | 0 |
-| last60d | 2026-10-07 | 8 | 12 | 6 | 14 | 5 | 0 |
-| 90d | 2026-09-07 | 13 | 17 | 6 | 21 | 5 | 0 |
-| last180d | 2026-06-09 | 20 | 45 | 6 | 36 | 6 | 0 |
-| 360d | 2025-12-11 | 100 | 71 | 6 | 89 | 9 | 0 |
-| last720d | 2024-12-16 | 100 | 71 | 6 | 89 | 9 | 564 |
+| 30d | 2026-11-08 | 1 | 7 | 2 | 6 | 2 | 14 |
+| last60d | 2026-10-09 | 9 | 16 | 2 | 15 | 4 | 50 |
+| 90d | 2026-09-09 | 14 | 21 | 2 | 21 | 4 | 72 |
+| last180d | 2026-06-11 | 21 | 49 | 2 | 36 | 5 | 142 |
+| 360d | 2025-12-13 | 100 | 75 | 2 | 90 | 8 | 563 |
+| last720d | 2024-12-18 | 100 | 75 | 2 | 90 | 8 | 573 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [purple-3.34.2-aarch64-apple-darwin.mcpb](https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-aarch64-apple-darwin.mcpb) | 3.1 MiB | `native/darwin/arm64` |
-| [purple-3.34.2-aarch64-apple-darwin.mcpb.sha256](https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-aarch64-apple-darwin.mcpb.sha256) | 106 B | `native/darwin/arm64` |
-| [purple-3.34.2-aarch64-apple-darwin.tar.gz](https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-aarch64-apple-darwin.tar.gz) | 3.0 MiB | `native/darwin/arm64` |
-| [purple-3.34.2-aarch64-apple-darwin.tar.gz.sha256](https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-aarch64-apple-darwin.tar.gz.sha256) | 108 B | `native/darwin/arm64` |
-| [purple-3.34.2-aarch64-unknown-linux-gnu.mcpb](https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-aarch64-unknown-linux-gnu.mcpb) | 3.3 MiB | `native/linux/arm64/glibc` |
-| [purple-3.34.2-aarch64-unknown-linux-gnu.mcpb.sha256](https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-aarch64-unknown-linux-gnu.mcpb.sha256) | 111 B | `native/linux/arm64/glibc` |
-| [purple-3.34.2-aarch64-unknown-linux-gnu.tar.gz](https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-aarch64-unknown-linux-gnu.tar.gz) | 3.3 MiB | `native/linux/arm64/glibc` |
-| [purple-3.34.2-aarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-aarch64-unknown-linux-gnu.tar.gz.sha256) | 113 B | `native/linux/arm64/glibc` |
-| [purple-3.34.2-aarch64-unknown-linux-musl.mcpb](https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-aarch64-unknown-linux-musl.mcpb) | 5.5 MiB | `native/linux/arm64/musl` |
-| [purple-3.34.2-aarch64-unknown-linux-musl.mcpb.sha256](https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-aarch64-unknown-linux-musl.mcpb.sha256) | 112 B | `native/linux/arm64/musl` |
-| [purple-3.34.2-aarch64-unknown-linux-musl.tar.gz](https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-aarch64-unknown-linux-musl.tar.gz) | 5.5 MiB | `native/linux/arm64/musl` |
-| [purple-3.34.2-aarch64-unknown-linux-musl.tar.gz.sha256](https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-aarch64-unknown-linux-musl.tar.gz.sha256) | 114 B | `native/linux/arm64/musl` |
-| [purple-3.34.2-x86_64-apple-darwin.mcpb](https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-x86_64-apple-darwin.mcpb) | 3.2 MiB | `native/darwin/x64` |
-| [purple-3.34.2-x86_64-apple-darwin.mcpb.sha256](https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-x86_64-apple-darwin.mcpb.sha256) | 105 B | `native/darwin/x64` |
-| [purple-3.34.2-x86_64-apple-darwin.tar.gz](https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-x86_64-apple-darwin.tar.gz) | 3.2 MiB | `native/darwin/x64` |
-| [purple-3.34.2-x86_64-apple-darwin.tar.gz.sha256](https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-x86_64-apple-darwin.tar.gz.sha256) | 107 B | `native/darwin/x64` |
-| [purple-3.34.2-x86_64-unknown-linux-gnu.mcpb](https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-x86_64-unknown-linux-gnu.mcpb) | 3.4 MiB | `native/linux/x64/glibc` |
-| [purple-3.34.2-x86_64-unknown-linux-gnu.mcpb.sha256](https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-x86_64-unknown-linux-gnu.mcpb.sha256) | 110 B | `native/linux/x64/glibc` |
-| [purple-3.34.2-x86_64-unknown-linux-gnu.tar.gz](https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-x86_64-unknown-linux-gnu.tar.gz) | 3.4 MiB | `native/linux/x64/glibc` |
-| [purple-3.34.2-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-x86_64-unknown-linux-gnu.tar.gz.sha256) | 112 B | `native/linux/x64/glibc` |
-| [purple-3.34.2-x86_64-unknown-linux-musl.mcpb](https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-x86_64-unknown-linux-musl.mcpb) | 5.5 MiB | `native/linux/x64/musl` |
-| [purple-3.34.2-x86_64-unknown-linux-musl.mcpb.sha256](https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-x86_64-unknown-linux-musl.mcpb.sha256) | 111 B | `native/linux/x64/musl` |
-| [purple-3.34.2-x86_64-unknown-linux-musl.tar.gz](https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-x86_64-unknown-linux-musl.tar.gz) | 5.4 MiB | `native/linux/x64/musl` |
-| [purple-3.34.2-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/erickochen/purple/releases/download/v3.34.2/purple-3.34.2-x86_64-unknown-linux-musl.tar.gz.sha256) | 113 B | `native/linux/x64/musl` |
+| [purple-3.34.3-aarch64-apple-darwin.mcpb](https://github.com/erickochen/purple/releases/download/v3.34.3/purple-3.34.3-aarch64-apple-darwin.mcpb) | 3.1 MiB | `native/darwin/arm64` |
+| [purple-3.34.3-aarch64-apple-darwin.mcpb.sha256](https://github.com/erickochen/purple/releases/download/v3.34.3/purple-3.34.3-aarch64-apple-darwin.mcpb.sha256) | 106 B | `native/darwin/arm64` |
+| [purple-3.34.3-aarch64-apple-darwin.tar.gz](https://github.com/erickochen/purple/releases/download/v3.34.3/purple-3.34.3-aarch64-apple-darwin.tar.gz) | 3.0 MiB | `native/darwin/arm64` |
+| [purple-3.34.3-aarch64-apple-darwin.tar.gz.sha256](https://github.com/erickochen/purple/releases/download/v3.34.3/purple-3.34.3-aarch64-apple-darwin.tar.gz.sha256) | 108 B | `native/darwin/arm64` |
+| [purple-3.34.3-aarch64-unknown-linux-gnu.mcpb](https://github.com/erickochen/purple/releases/download/v3.34.3/purple-3.34.3-aarch64-unknown-linux-gnu.mcpb) | 3.3 MiB | `native/linux/arm64/glibc` |
+| [purple-3.34.3-aarch64-unknown-linux-gnu.mcpb.sha256](https://github.com/erickochen/purple/releases/download/v3.34.3/purple-3.34.3-aarch64-unknown-linux-gnu.mcpb.sha256) | 111 B | `native/linux/arm64/glibc` |
+| [purple-3.34.3-aarch64-unknown-linux-gnu.tar.gz](https://github.com/erickochen/purple/releases/download/v3.34.3/purple-3.34.3-aarch64-unknown-linux-gnu.tar.gz) | 3.3 MiB | `native/linux/arm64/glibc` |
+| [purple-3.34.3-aarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/erickochen/purple/releases/download/v3.34.3/purple-3.34.3-aarch64-unknown-linux-gnu.tar.gz.sha256) | 113 B | `native/linux/arm64/glibc` |
+| [purple-3.34.3-aarch64-unknown-linux-musl.mcpb](https://github.com/erickochen/purple/releases/download/v3.34.3/purple-3.34.3-aarch64-unknown-linux-musl.mcpb) | 5.5 MiB | `native/linux/arm64/musl` |
+| [purple-3.34.3-aarch64-unknown-linux-musl.mcpb.sha256](https://github.com/erickochen/purple/releases/download/v3.34.3/purple-3.34.3-aarch64-unknown-linux-musl.mcpb.sha256) | 112 B | `native/linux/arm64/musl` |
+| [purple-3.34.3-aarch64-unknown-linux-musl.tar.gz](https://github.com/erickochen/purple/releases/download/v3.34.3/purple-3.34.3-aarch64-unknown-linux-musl.tar.gz) | 5.5 MiB | `native/linux/arm64/musl` |
+| [purple-3.34.3-aarch64-unknown-linux-musl.tar.gz.sha256](https://github.com/erickochen/purple/releases/download/v3.34.3/purple-3.34.3-aarch64-unknown-linux-musl.tar.gz.sha256) | 114 B | `native/linux/arm64/musl` |
+| [purple-3.34.3-x86_64-apple-darwin.mcpb](https://github.com/erickochen/purple/releases/download/v3.34.3/purple-3.34.3-x86_64-apple-darwin.mcpb) | 3.2 MiB | `native/darwin/x64` |
+| [purple-3.34.3-x86_64-apple-darwin.mcpb.sha256](https://github.com/erickochen/purple/releases/download/v3.34.3/purple-3.34.3-x86_64-apple-darwin.mcpb.sha256) | 105 B | `native/darwin/x64` |
+| [purple-3.34.3-x86_64-apple-darwin.tar.gz](https://github.com/erickochen/purple/releases/download/v3.34.3/purple-3.34.3-x86_64-apple-darwin.tar.gz) | 3.2 MiB | `native/darwin/x64` |
+| [purple-3.34.3-x86_64-apple-darwin.tar.gz.sha256](https://github.com/erickochen/purple/releases/download/v3.34.3/purple-3.34.3-x86_64-apple-darwin.tar.gz.sha256) | 107 B | `native/darwin/x64` |
+| [purple-3.34.3-x86_64-unknown-linux-gnu.mcpb](https://github.com/erickochen/purple/releases/download/v3.34.3/purple-3.34.3-x86_64-unknown-linux-gnu.mcpb) | 3.4 MiB | `native/linux/x64/glibc` |
+| [purple-3.34.3-x86_64-unknown-linux-gnu.mcpb.sha256](https://github.com/erickochen/purple/releases/download/v3.34.3/purple-3.34.3-x86_64-unknown-linux-gnu.mcpb.sha256) | 110 B | `native/linux/x64/glibc` |
+| [purple-3.34.3-x86_64-unknown-linux-gnu.tar.gz](https://github.com/erickochen/purple/releases/download/v3.34.3/purple-3.34.3-x86_64-unknown-linux-gnu.tar.gz) | 3.4 MiB | `native/linux/x64/glibc` |
+| [purple-3.34.3-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/erickochen/purple/releases/download/v3.34.3/purple-3.34.3-x86_64-unknown-linux-gnu.tar.gz.sha256) | 112 B | `native/linux/x64/glibc` |
+| [purple-3.34.3-x86_64-unknown-linux-musl.mcpb](https://github.com/erickochen/purple/releases/download/v3.34.3/purple-3.34.3-x86_64-unknown-linux-musl.mcpb) | 5.5 MiB | `native/linux/x64/musl` |
+| [purple-3.34.3-x86_64-unknown-linux-musl.mcpb.sha256](https://github.com/erickochen/purple/releases/download/v3.34.3/purple-3.34.3-x86_64-unknown-linux-musl.mcpb.sha256) | 111 B | `native/linux/x64/musl` |
+| [purple-3.34.3-x86_64-unknown-linux-musl.tar.gz](https://github.com/erickochen/purple/releases/download/v3.34.3/purple-3.34.3-x86_64-unknown-linux-musl.tar.gz) | 5.4 MiB | `native/linux/x64/musl` |
+| [purple-3.34.3-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/erickochen/purple/releases/download/v3.34.3/purple-3.34.3-x86_64-unknown-linux-musl.tar.gz.sha256) | 113 B | `native/linux/x64/musl` |
 
 ## Improve this data
 
@@ -93,4 +93,4 @@ Install metadata for purple lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:28:00Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:30:11Z._
