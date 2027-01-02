@@ -1,0 +1,179 @@
+about:
+  description: "SSH manager, SSH config editor, file transfer, tunnels, containers and MCP server in one terminal app. I only wanted bookmarks. 💜"
+  license: MIT
+  homepage: https://getpurple.sh
+  head: 86a1d52
+  archived: false
+  latestVersion: "v4.8.0"
+  latestRelease: "v4.8.0"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T07:28:01Z
+timeline:
+  created: 2026-02-19
+  lastCommit: 2027-01-01
+  lastVersion: 2027-01-01
+  lastRelease: 2027-01-01
+  lastPrerelease: 
+popularity:
+  star: 855
+  watcher: 2
+  fork: 47
+  release: 257
+  contributor: 7
+  pullRequest: 103
+  issue: 100
+language:
+  Rust: 10495866
+  MDX: 563785
+  JavaScript: 143770
+  Shell: 119767
+  HTML: 32314
+  TypeScript: 9848
+  Python: 8413
+  Nix: 5420
+  CSS: 4766
+  Astro: 1735
+totalBytes: 11385684
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 29
+    mergedPR: 5
+    openPR: 0
+    closedIssue: 4
+    openIssue: 0
+    commit: 131
+  last60d:
+    since: 2026-11-03
+    release: 32
+    mergedPR: 14
+    openPR: 0
+    closedIssue: 10
+    openIssue: 0
+    commit: 147
+  last90d:
+    since: 2026-10-04
+    release: 37
+    mergedPR: 23
+    openPR: 0
+    closedIssue: 21
+    openIssue: 0
+    commit: 180
+  last180d:
+    since: 2026-07-06
+    release: 48
+    mergedPR: 49
+    openPR: 0
+    closedIssue: 41
+    openIssue: 0
+    commit: 252
+  last360d:
+    since: 2026-01-07
+    release: 100
+    mergedPR: 82
+    openPR: 0
+    closedIssue: 99
+    openIssue: 1
+    commit: 690
+  last720d:
+    since: 2025-01-12
+    release: 100
+    mergedPR: 82
+    openPR: 0
+    closedIssue: 99
+    openIssue: 1
+    commit: 700
+total:
+  release: 257
+  mergedPR: 82
+  openPR: 0
+  closedIssue: 99
+  openIssue: 1
+  commit: 700
+---
+path: /home/runner/.x-repo/github.com/erickochen/purple
+collectedAt: 2027-01-02T07:28:24Z
+loc:
+  Rust:
+    code: 244520
+    comments: 15008
+    blanks: 22534
+    files: 333
+  Json:
+    code: 8329
+    comments: 0
+    blanks: 0
+    files: 70
+  JavaScript:
+    code: 3337
+    comments: 148
+    blanks: 284
+    files: 19
+  Sh:
+    code: 2000
+    comments: 740
+    blanks: 278
+    files: 17
+  Bitbake:
+    code: 280
+    comments: 182
+    blanks: 105
+    files: 21
+  TypeScript:
+    code: 233
+    comments: 34
+    blanks: 22
+    files: 4
+  Css:
+    code: 182
+    comments: 11
+    blanks: 14
+    files: 1
+  Html:
+    code: 168
+    comments: 0
+    blanks: 9
+    files: 1
+  Nix:
+    code: 133
+    comments: 17
+    blanks: 19
+    files: 1
+  Toml:
+    code: 129
+    comments: 29
+    blanks: 18
+    files: 6
+  Python:
+    code: 121
+    comments: 6
+    blanks: 0
+    files: 2
+  Svg:
+    code: 57
+    comments: 0
+    blanks: 0
+    files: 24
+  Xml:
+    code: 55
+    comments: 0
+    blanks: 0
+    files: 3
+  Markdown:
+    code: 0
+    comments: 2649
+    blanks: 960
+    files: 20
+  Text:
+    code: 0
+    comments: 87
+    blanks: 21
+    files: 3
+total:
+  code: 259823
+  comments: 32013
+  blanks: 24638
+  files: 525
+---
+
+---
